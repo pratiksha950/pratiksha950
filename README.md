@@ -7,7 +7,7 @@ I'm **Pratiksha Salunke**, a Full Stack Developer and B.E. Electronics & Compute
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/pratiksha-salunke-b92b4130a)
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:salunkepratiksha950@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-purple?style=for-the-badge&logo=vercel&logoColor=white)](https://portfoliopratiksha-beryl.vercel.app/)
-[![Resume](https://img.shields.io/badge/Resume-View%20PDF-red?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./Pratiksha_Nanasaheb_Salunke_Full_Stack_Developer.pdf)
+[![Resume](https://img.shields.io/badge/Resume-View%20PDF-red?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/pratiksha950/pratiksha950/raw/refs/heads/main/Pratiksha_Nanasaheb_Salunke_FlowCV_Resume_2026-10-05%20(1)-1.pdf)
 
 ## 💻 Tech Stack
 
