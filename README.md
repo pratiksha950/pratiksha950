@@ -7,7 +7,7 @@ I'm **Pratiksha Salunke**, a Full Stack Developer and B.E. Electronics & Compute
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/pratiksha-salunke-b92b4130a)
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:salunkepratiksha950@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-purple?style=for-the-badge&logo=vercel&logoColor=white)](https://portfoliopratiksha-beryl.vercel.app/)
-[![Resume](https://img.shields.io/badge/Resume-View%20PDF-red?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](PASTE_YOUR_RESUME_LINK_HERE)
+[![Resume](https://img.shields.io/badge/Resume-View%20PDF-red?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./Pratiksha_Nanasaheb_Salunke_Full_Stack_Developer.pdf)
 
 ## 💻 Tech Stack
 
@@ -22,12 +22,13 @@ I'm **Pratiksha Salunke**, a Full Stack Developer and B.E. Electronics & Compute
 ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
 ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7)
 ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
+![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white)
 
 ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
 
 
-![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white)
+
 
 ## 📊 GitHub Stats
 
